@@ -1,0 +1,62 @@
+[
+  {
+    "id": "PHONE-A55",
+    "sku": "PRD-101",
+    "name": "Samsung Galaxy A55",
+    "category": "phone",
+    "price_inr": 39999,
+    "stock": 18,
+    "features": ["6.6 inch AMOLED display", "50 MP camera", "IP67 water resistance", "5000 mAh battery"],
+    "best_for": "balanced camera, display, and software updates"
+  },
+  {
+    "id": "PHONE-RN13",
+    "sku": "PRD-102",
+    "name": "Redmi Note 13",
+    "category": "phone",
+    "price_inr": 17999,
+    "stock": 42,
+    "features": ["6.67 inch AMOLED display", "108 MP camera", "5000 mAh battery", "33 W fast charging"],
+    "best_for": "high-value phone under Rs 20000"
+  },
+  {
+    "id": "PHONE-M35",
+    "sku": "PRD-103",
+    "name": "Samsung Galaxy M35",
+    "category": "phone",
+    "price_inr": 19999,
+    "stock": 24,
+    "features": ["6000 mAh battery", "120 Hz AMOLED display", "50 MP camera", "5G support"],
+    "best_for": "long battery life under Rs 20000"
+  },
+  {
+    "id": "TV-SAM55",
+    "sku": "PRD-201",
+    "name": "Samsung Crystal 55 inch 4K TV",
+    "category": "tv",
+    "price_inr": 52999,
+    "stock": 9,
+    "features": ["55 inch 4K panel", "HDR10+", "Smart TV apps", "20 W speakers"],
+    "best_for": "large living-room 4K viewing"
+  },
+  {
+    "id": "DECODER-X1",
+    "sku": "PRD-301",
+    "name": "StreamBox X1 TV Decoder",
+    "category": "decoder",
+    "price_inr": 3999,
+    "stock": 63,
+    "features": ["4K streaming", "Wi-Fi 6", "voice remote", "HDMI 2.1"],
+    "best_for": "turning any HDMI TV into a streaming TV"
+  },
+  {
+    "id": "ACC-C65",
+    "sku": "PRD-401",
+    "name": "65 W USB-C Fast Charger",
+    "category": "accessory",
+    "price_inr": 1499,
+    "stock": 75,
+    "features": ["USB-C PD", "GaN compact body", "1.5 m cable included"],
+    "best_for": "fast charging phones and tablets"
+  }
+]

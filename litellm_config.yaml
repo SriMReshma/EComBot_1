@@ -1,0 +1,17 @@
+model_list:
+  - model_name: fast-faq
+    litellm_params:
+      model: openrouter/google/gemini-2.5-flash
+      api_key: os.environ/OPENROUTER_API_KEY
+  - model_name: deep-support
+    litellm_params:
+      model: openrouter/openai/gpt-4o-mini
+      api_key: os.environ/OPENROUTER_API_KEY
+
+router_settings:
+  fallbacks:
+    - fast-faq:
+        - deep-support
+    - deep-support:
+        - fast-faq
+

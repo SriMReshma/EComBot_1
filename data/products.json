@@ -1,0 +1,9 @@
+[
+  {"id": "PHONE-A55", "sku": "PRD-101", "name": "Samsung Galaxy A55", "category": "phone", "price_inr": 39999, "stock": 18},
+  {"id": "PHONE-RN13", "sku": "PRD-102", "name": "Redmi Note 13", "category": "phone", "price_inr": 17999, "stock": 42},
+  {"id": "PHONE-M35", "sku": "PRD-103", "name": "Samsung Galaxy M35", "category": "phone", "price_inr": 19999, "stock": 24},
+  {"id": "TV-SAM55", "sku": "PRD-201", "name": "Samsung Crystal 55 inch 4K TV", "category": "tv", "price_inr": 52999, "stock": 9},
+  {"id": "DECODER-X1", "sku": "PRD-301", "name": "StreamBox X1 TV Decoder", "category": "decoder", "price_inr": 3999, "stock": 63},
+  {"id": "ACC-C65", "sku": "PRD-401", "name": "65 W USB-C Fast Charger", "category": "accessory", "price_inr": 1499, "stock": 75}
+]
+
