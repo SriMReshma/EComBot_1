@@ -100,3 +100,4 @@ docker compose up --build ecombot
 - Security: input guardrail, output PII/competitor filter, tool input validation.
 - CI/CD: `.github/workflows/ecombot-ci.yml` runs lint, tests, eval smoke, build.
 
+"EComBot_CapstoneProject" 
