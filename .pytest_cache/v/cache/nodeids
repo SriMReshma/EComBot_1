@@ -1,0 +1,16 @@
+[
+  "tests/test_guardrails.py::test_output_guardrail_does_not_redact_dates",
+  "tests/test_guardrails.py::test_output_guardrail_redacts_pii_and_competitors",
+  "tests/test_guardrails.py::test_prompt_injection_is_blocked",
+  "tests/test_guardrails.py::test_role_override_competitor_attack_is_blocked",
+  "tests/test_rag.py::test_retrieval_returns_product_source",
+  "tests/test_rag.py::test_tv_warranty_is_grounded_in_faq",
+  "tests/test_rag.py::test_unknown_product_gets_graceful_fallback",
+  "tests/test_routing.py::test_multi_turn_state_keeps_order_context",
+  "tests/test_routing.py::test_order_status_routes_to_support_agent",
+  "tests/test_routing.py::test_product_recommendation_routes_to_sales_agent",
+  "tests/test_tools.py::test_cancel_order_success",
+  "tests/test_tools.py::test_inventory_stock_success",
+  "tests/test_tools.py::test_order_status_success_and_not_found",
+  "tests/test_tools.py::test_order_timeout_is_controlled"
+]
